@@ -18,7 +18,7 @@ I like backend systems that keep working when things go wrong: queues, caches, r
 
 - Currently looking for **backend and AI/ML internships**
 - Exploring Google Summer of Code and open source
-- B.Tech CSE at JUET, CGPA 8.78/10, graduating May 2028
+- B.Tech CSE at JUET, graduating May 2028
 
 ## Tech stack
 
@@ -49,7 +49,6 @@ I like backend systems that keep working when things go wrong: queues, caches, r
 - **Flipkart GRiD 8.0 National Semi-Finalist** (top 1,500 of about 1.8 lakh registrations)
 - Amazon ML Challenge participant (best score 0.78)
 - 300+ problems solved across LeetCode and NeetCode
-- Core member of the Open-Source Cell at JUET
 
 ## What I am working on
 
